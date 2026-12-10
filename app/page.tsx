@@ -5,7 +5,7 @@ const capabilities = [
   ["01","Onyitech Research Workspace","A connected environment for research planning, project development and a growing set of research workflow tools.","/ai-ml"],
   ["02","Research Instrument Hosting & Data Collection","Develop and host online research instruments, with structured response collection and submission-management workflows.","/solutions"],
   ["03","Manuscript Integrity & Citation Screening","Advisory screening for manuscript structure, citation–reference matching, DOI and URL checks, and research-document completeness.","/solutions"],
-  ["04","Academic Journal Development & OJS","Journal websites, Open Journal Systems deployment, hosting, upgrades, technical maintenance and editorial workflow configuration.","/publishing"],
+  ["04","Academic Journal Infrastructure & OJS Hosting","Managed journal hosting, OJS deployment, cloud server administration, security, backups, upgrades and technical support.","/publishing"],
   ["05","DOI & Scholarly Metadata Support","Structured article metadata preparation, DOI workflow support and scholarly publishing metadata management.","/publishing"],
   ["06","International Publishing Support","Coordination of publisher invoices and eligible international payment arrangements for authors and research clients.","/publishing"],
   ["07","Research Data & Intelligence","Research data workflows, statistical analysis support, machine-learning exploration and decision-support systems.","/ai-ml"],
@@ -27,7 +27,7 @@ export default function Home() {
             <div>
               <p className="eyebrow">RESEARCH · DATA · AI · PUBLISHING</p>
               <h1>Research technology for the complete research lifecycle.</h1>
-              <p className="lede">Onyitech JournalHub Ltd develops research technology and academic publishing infrastructure. We support researchers, journal owners, universities and organizations with research workspace tools, online instruments, manuscript screening, journal systems, scholarly metadata and publishing coordination.</p>
+              <p className="lede">Onyitech JournalHub Ltd develops research technology and academic publishing infrastructure. We support researchers, journal owners, universities and organizations with research workspace tools, online instruments, manuscript screening, managed journal hosting, scholarly metadata and publishing coordination.</p>
               <div className="cta-row">
                 <a className="btn-primary" href="/contact">Start a project</a>
                 <a className="secondary-link" href="/solutions">Explore solutions →</a>
@@ -52,7 +52,7 @@ export default function Home() {
           <div className="wrap intro-grid">
             <div><p className="eyebrow">WHAT WE DO</p><h2>Technology for research, scholarly publishing and evidence-led work.</h2></div>
             <div>
-              <p>We work across the research and publishing lifecycle — from project planning and online instrument hosting to manuscript integrity screening, journal infrastructure, scholarly metadata and publication support.</p>
+              <p>We work across the research and publishing lifecycle — from project planning and online instrument hosting to manuscript integrity screening, managed journal infrastructure, scholarly metadata and publication support.</p>
               <p>Our services combine practical technical delivery with software development. We distinguish operational services from platform capabilities that are still being developed or rolled out.</p>
             </div>
           </div>
@@ -78,7 +78,7 @@ export default function Home() {
             <div className="audience-grid">
               <article className="audience-card"><h3>Researchers &amp; Research Groups</h3><p>Tools for research planning, project development, data workflows, analysis and publication preparation.</p></article>
               <article className="audience-card"><h3>Universities &amp; Research Centres</h3><p>Digital infrastructure, research systems and automation for departments, faculties and scholarly communities.</p></article>
-              <article className="audience-card"><h3>Journal Publishers</h3><p>OJS platforms, editorial workflows, metadata, hosting and technical publishing support.</p></article>
+              <article className="audience-card"><h3>Journal Publishers</h3><p>Managed OJS hosting, editorial workflows, metadata, cloud infrastructure and technical publishing support.</p></article>
               <article className="audience-card"><h3>NGOs &amp; Organizations</h3><p>Evidence collection, research workflows, data systems and technology designed around operational needs.</p></article>
               <article className="audience-card"><h3>Companies &amp; Brands</h3><p>Market and customer research workflows for understanding products, customers, demand and brand perception.</p></article>
               <article className="audience-card"><h3>Authors &amp; Research Consultants</h3><p>Practical support with publisher invoices, publication administration and eligible international payment coordination.</p></article>
